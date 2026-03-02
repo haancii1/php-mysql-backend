@@ -1,0 +1,17 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+}
+
+.card {
+    border-radius: 15px;
+}
+
+table {
+    table-layout: fixed;
+    word-wrap: break-word;
+}
+
+td, th {
+    word-break: break-word;
+}
